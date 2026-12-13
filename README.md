@@ -1,32 +1,44 @@
-# 👋 Farangiz | Portfolio
+<h1 align="center">👋 Salom, men Farangiz!</h1>
 
-Salom! Men Farangiz, yangi boshlovchi dasturchiman. IT olamida endigina o'rganyapman va har kuni oldinga intilyapman.
+<p align="center">
+  Yangi boshlovchi dasturchi 👩‍💻 IT olamida endigina o'rganyapman va har kuni oldinga intilyapman 🚀
+</p>
 
-## 📌 Loyiha haqida
+<p align="center">
+  <a href="https://portfolio-32az.netlify.app">
+    <img src="https://img.shields.io/badge/🌸_Saytni_ochish-ec4899?style=for-the-badge" alt="Saytni ochish">
+  </a>
+  <a href="https://t.me/jihye_bum">
+    <img src="https://img.shields.io/badge/Telegram-@jihye__bum-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+</p>
 
-Bu mening birinchi shaxsiy portfolio sahifam. Unda o'zim haqimda qisqacha ma'lumot, bilimlarim, loyihalarim va aloqa ma'lumotlarim joylashgan.
+---
 
-Sahifa quyidagi bo'limlardan iborat:
+## 🙋‍♀️ Men haqimda
 
-- Men haqimda: o'zim va dasturlashga bo'lgan qiziqishim haqida
-- Bilimlarim: hozircha o'rgangan texnologiyalarim
-- Loyihalarim: o'quv loyihalarim ro'yxati
-- Aloqa: men bilan bog'lanish uchun Telegram havolasi
+Mening ismim Farangiz. Dasturlashni yaqinda o'rganishni boshladim. Veb-sahifalar yaratish menga juda yoqadi va yangi narsalarni o'rganishdan charchamayman.
 
-## 🛠 Texnologiyalar
+## 🛠 Ko'nikmalarim
 
-| Texnologiya | Izoh |
-|-------------|------|
-| HTML | Sahifa tuzilmasini yaratish |
-| CSS | Sahifani bezash |
-| Bootstrap | Tayyor dizayn komponentlari |
-| Tilda | Saytlarni konstruktorda yaratish |
-| Git va GitHub | Kodni saqlash va versiyalarni boshqarish |
+| Ko'nikma | Nima uchun ishlataman |
+|:--|:--|
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) | Sahifa tuzilmasini yaratish |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | Sahifani bezash |
+| ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) | Tayyor dizayn komponentlari |
+| ![Tilda](https://img.shields.io/badge/Tilda-000000?style=for-the-badge) | Saytlarni konstruktorda yaratish |
+| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | Kod versiyalarini boshqarish |
+| ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) | Kodni saqlash va ulashish |
+| ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) | Saytni internetga joylashtirish |
 
 ## 🚀 Loyihalarim
 
-1. Birinchi veb-sahifa: online darslarda yaratilgan o'quv loyiha (HTML, CSS)
-2. Portfolio sahifam: shu sahifaning o'zi, mening birinchi shaxsiy loyiham
+| № | Loyiha | Tavsif |
+|:-:|:--|:--|
+| 1 | Birinchi veb-sahifa | Online darslarda yaratilgan o'quv loyiha (HTML, CSS) |
+| 2 | Portfolio sahifam | Shu sahifaning o'zi: mening birinchi shaxsiy loyiham (HTML, Bootstrap) |
+
+> 🌱 Hozircha o'quv loyihalarim ustida ishlayapman. Tez orada yangilari paydo bo'ladi!
 
 ## 📬 Aloqa
 
@@ -34,8 +46,10 @@ Men bilan Telegram orqali bog'lanishingiz mumkin: [@jihye_bum](https://t.me/jihy
 
 ## 🔗 Loyihaga kirish
 
- ### 👉 [Saytni ochish: portfolio-32az.netlify.app](https://portfolio-32az.netlify.app) 👈
+<p align="center">
+  <a href="https://portfolio-32az.netlify.app"><b>👉 portfolio-32az.netlify.app 👈</b></a>
+</p>
 
 ---
 
-© 2026 Farangiz. Barcha huquqlar himoyalangan.
+<p align="center">© 2026 Farangiz. Barcha huquqlar himoyalangan.</p>
