@@ -4,69 +4,100 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Farangiz | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #faf5ff; color: #3b2a4d; }
+    .hero { background: linear-gradient(135deg, #ec4899, #8b5cf6); color: #fff; padding: 90px 0; }
+    .navbar { background: #6d28d9; }
+    .section-title { color: #7c3aed; font-weight: 700; margin-bottom: 24px; }
+    .card { border: 0; border-radius: 16px; box-shadow: 0 6px 18px rgba(124, 58, 237, .12); }
+    .skill { background: #ede9fe; color: #6d28d9; font-size: 1rem; padding: 10px 18px; border-radius: 30px; margin: 4px; display: inline-block; }
+    .btn-main { background: #ec4899; color: #fff; border-radius: 30px; padding: 10px 28px; }
+    .btn-main:hover { background: #db2777; color: #fff; }
+    footer { background: #3b0764; color: #e9d5ff; }
+  </style>
 </head>
 <body>
 
-  <header>
-    <h1>Salom, men Farangiz! 👋</h1>
-    <p>Yangi boshlovchi dasturchi. IT olamida endigina o'rganyapman va har kuni oldinga intilyapman.</p>
-    <nav>
-      <a href="#haqimda">Men haqimda</a> |
-      <a href="#bilimlarim">Bilimlarim</a> |
-      <a href="#loyihalar">Loyihalarim</a> |
-      <a href="#aloqa">Aloqa</a>
-    </nav>
+  <nav class="navbar navbar-expand-md navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Farangiz</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#haqimda">Men haqimda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bilimlarim">Bilimlarim</a></li>
+          <li class="nav-item"><a class="nav-link" href="#loyihalar">Loyihalarim</a></li>
+          <li class="nav-item"><a class="nav-link" href="#aloqa">Aloqa</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Salom, men Farangiz! 👋</h1>
+      <p class="lead mt-3">Yangi boshlovchi dasturchi. IT olamida endigina o'rganyapman va har kuni oldinga intilyapman.</p>
+      <a href="#aloqa" class="btn btn-light btn-lg rounded-pill mt-3">Bog'lanish</a>
+    </div>
   </header>
 
-  <hr>
+  <main class="container py-5">
 
-  <main>
-    <section id="haqimda">
-      <h2>Men haqimda</h2>
-      <p>
-        Mening ismim Farangiz. Men dasturlashni yaqinda o'rganishni boshladim.
-        Veb-sahifalar yaratish menga juda yoqadi va men yangi narsalarni o'rganishdan charchamayman.
-      </p>
+    <section id="haqimda" class="mb-5">
+      <h2 class="section-title">Men haqimda</h2>
+      <div class="card p-4">
+        <p class="mb-0">
+          Mening ismim Farangiz. Men dasturlashni yaqinda o'rganishni boshladim.
+          Veb-sahifalar yaratish menga juda yoqadi va men yangi narsalarni o'rganishdan charchamayman.
+        </p>
+      </div>
     </section>
 
-    <section id="bilimlarim">
-      <h2>Bilimlarim</h2>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Bootstrap</li>
-        <li>Tilda</li>
-        <li>Git va GitHub</li>
-      </ul>
+    <section id="bilimlarim" class="mb-5">
+      <h2 class="section-title">Bilimlarim</h2>
+      <div>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Bootstrap</span>
+        <span class="skill">Tilda</span>
+        <span class="skill">Git va GitHub</span>
+      </div>
     </section>
 
-    <section id="loyihalar">
-      <h2>Loyihalarim</h2>
+    <section id="loyihalar" class="mb-5">
+      <h2 class="section-title">Loyihalarim</h2>
       <p>Hozircha o'quv loyihalarim ustida ishlayapman. Tez orada yangilari paydo bo'ladi! 🚀</p>
-      <ol>
-        <li>
-          <h3>Birinchi veb-sahifa</h3>
-          <p>Online darslarda yaratilgan o'quv loyiha (HTML, CSS).</p>
-        </li>
-        <li>
-          <h3>Portfolio sahifam</h3>
-          <p>Shu sahifaning o'zi: mening birinchi shaxsiy loyiham.</p>
-        </li>
-      </ol>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 p-4">
+            <h3 class="h5">Birinchi veb-sahifa</h3>
+            <p class="mb-0">Online darslarda yaratilgan o'quv loyiha (HTML, CSS).</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 p-4">
+            <h3 class="h5">Portfolio sahifam</h3>
+            <p class="mb-0">Shu sahifaning o'zi: mening birinchi shaxsiy loyiham.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="aloqa">
-      <h2>Aloqa</h2>
+    <section id="aloqa" class="text-center">
+      <h2 class="section-title">Aloqa</h2>
       <p>Men bilan Telegram orqali bog'lanishingiz mumkin:</p>
-      <p><a href="https://t.me/t.me/jihye_bum">Telegram:@jihye_bum</a></p>
+      <a class="btn btn-main" href="https://t.me/jihye_bum">Telegram: @jihye_bum</a>
     </section>
+
   </main>
 
-  <hr>
-
-  <footer>
-    <p>© 2026 Farangiz. Barcha huquqlar himoyalangan.</p>
+  <footer class="text-center py-4">
+    <p class="mb-0">© 2026 Farangiz. Barcha huquqlar himoyalangan.</p>
   </footer>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
