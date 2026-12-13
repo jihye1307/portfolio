@@ -30,7 +30,7 @@ Sahifa quyidagi bo'limlardan iborat:
 
 ## 📬 Aloqa
 
-Men bilan Telegram orqali bog'lanishingiz mumkin: [@SIZNING_USERNAME](https://t.me/SIZNING_USERNAME)
+Men bilan Telegram orqali bog'lanishingiz mumkin: [@jihye_bum](https://t.me/jihye_bum)
 
 ## 🔗 Loyihaga kirish
 
