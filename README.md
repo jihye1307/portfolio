@@ -34,7 +34,7 @@ Men bilan Telegram orqali bog'lanishingiz mumkin: [@SIZNING_USERNAME](https://t.
 
 ## 🔗 Loyihaga kirish
 
-### 👉 [Saytni ochish: portfolio-axbr.netlify.app](https://portfolio-axbr.netlify.app) 👈
+ ### 👉 [Saytni ochish: portfolio-32az.netlify.app](https://portfolio-32az.netlify.app) 👈
 
 ---
 
