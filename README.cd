@@ -1,67 +1,41 @@
-<h1 align="center">Salom, men Farangiz! 👋</h1>
+# 👋 Farangiz | Portfolio
 
-<p align="center">
-  🌱 Yangi boshlovchi dasturchi · 💻 Veb-sahifalar yaratishni o'rganyapman · 🚀 Har kuni oldinga!
-</p>
+Salom! Men Farangiz, yangi boshlovchi dasturchiman. IT olamida endigina o'rganyapman va har kuni oldinga intilyapman.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
+## 📌 Loyiha haqida
 
----
+Bu mening birinchi shaxsiy portfolio sahifam. Unda o'zim haqimda qisqacha ma'lumot, bilimlarim, loyihalarim va aloqa ma'lumotlarim joylashgan.
 
-## 👩‍💻 Men haqimda
+Sahifa quyidagi bo'limlardan iborat:
 
-Mening ismim Farangiz. Men dasturlashni yaqinda o'rganishni boshladim va veb-sahifalar yaratish menga juda yoqadi. Yangi narsalarni o'rganishdan hech charchamayman! ✨
+- Men haqimda: o'zim va dasturlashga bo'lgan qiziqishim haqida
+- Bilimlarim: hozircha o'rgangan texnologiyalarim
+- Loyihalarim: o'quv loyihalarim ro'yxati
+- Aloqa: men bilan bog'lanish uchun Telegram havolasi
 
----
+## 🛠 Texnologiyalar
 
-## 🛠 Bilimlarim
+| Texnologiya | Izoh |
+|-------------|------|
+| HTML | Sahifa tuzilmasini yaratish |
+| CSS | Sahifani bezash |
+| Bootstrap | Tayyor dizayn komponentlari |
+| Tilda | Saytlarni konstruktorda yaratish |
+| Git va GitHub | Kodni saqlash va versiyalarni boshqarish |
 
-| Texnologiya | Daraja |
-|-------------|--------|
-| 🟠 HTML | Boshlang'ich |
-| 🔵 CSS | Boshlang'ich |
-| 🟣 Bootstrap | Boshlang'ich |
-| 🎨 Tilda | Boshlang'ich |
-| 🔴 Git | Boshlang'ich |
+## 🚀 Loyihalarim
 
----
-
-## 📂 Loyihalarim
-
-| # | Loyiha | Tavsif |
-|---|--------|--------|
-| 1 | 🌐 Birinchi veb-sahifa | Online darslarda yaratilgan o'quv loyiha (HTML, CSS) |
-| 2 | 🧑‍🎨 Portfolio sahifam | Mening birinchi shaxsiy loyiham: [index.html](./index.html) |
-
-> 🚧 Yangi loyihalar tez orada qo'shiladi!
-
----
-
-## 🎯 Maqsadlarim
-
-- [x] HTML va CSS asoslarini o'rganish
-- [x] Git bilan tanishish
-- [ ] JavaScript o'rganish
-- [ ] Birinchi haqiqiy loyihani yaratish
-- [ ] Portfolio ni doim yangilab turish
-
----
+1. Birinchi veb-sahifa: online darslarda yaratilgan o'quv loyiha (HTML, CSS)
+2. Portfolio sahifam: shu sahifaning o'zi, mening birinchi shaxsiy loyiham
 
 ## 📬 Aloqa
 
-<p align="left">
-  <a href="https://t.me/@jihye_bum">
-    <img src="https://share.google/c2CrOtb839c84sS3G" alt="Telegram">
-  </a>
-</p>
+Men bilan Telegram orqali bog'lanishingiz mumkin: [@SIZNING_USERNAME](https://t.me/SIZNING_USERNAME)
+
+## 🔗 Loyihaga kirish
+
+### 👉 [Saytni ochish: portfolio-axbr.netlify.app](https://portfolio-axbr.netlify.app) 👈
 
 ---
 
-<p align="center">
-  ⭐ Portfolioim yoqqan bo'lsa, yulduzcha qo'yishni unutmang! ⭐
-</p>
+© 2026 Farangiz. Barcha huquqlar himoyalangan.
